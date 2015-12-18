@@ -3,6 +3,10 @@
     * Header
     * Header AdSpot
     * Content
-      * Primary
+      * Primary (Blogroll)
+        * Main
+          * Article (Post)
+      *  Secondary (Sidebar)
+        * Widgets
   * Footer
   * wpadminbar
